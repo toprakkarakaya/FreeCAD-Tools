@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>Simple Assembly</name>
+  <description>Origin-based assembly joints: joints relate component origins through stored offsets, so editing part features never breaks them.</description>
+  <version>0.1.0</version>
+  <date>2026-10-04</date>
+  <maintainer email="toprak_karakaya@hotmail.com">Toprak Karakaya</maintainer>
+  <license>LGPL-2.1-or-later</license>
+  <content>
+    <workbench>
+      <name>Simple Assembly</name>
+      <classname>SimpleAssemblyWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <icon>Resources/icons/SimpleAssembly.svg</icon>
+      <freecadmin>1.0.0</freecadmin>
+    </workbench>
+  </content>
+</package>

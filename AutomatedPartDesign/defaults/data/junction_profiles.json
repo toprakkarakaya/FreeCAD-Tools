@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "category": "Round tube",
+      "name": "\u00d810",
+      "shape": "circle",
+      "size": 10.0,
+      "height": 0.0,
+      "outer": "circle",
+      "wall": 1.5,
+      "stop": 6.0,
+      "length": 12.0,
+      "lip": 1.2
+    },
+    {
+      "category": "Round tube",
+      "name": "\u00d816",
+      "shape": "circle",
+      "size": 16.0,
+      "height": 0.0,
+      "outer": "circle",
+      "wall": 2.5,
+      "stop": 15.0,
+      "length": 30.0,
+      "lip": 1.5
+    },
+    {
+      "category": "Round tube",
+      "name": "\u00d816 - External",
+      "shape": "circle",
+      "size": 13.0,
+      "height": 0.0,
+      "outer": "circle",
+      "wall": 1.5,
+      "stop": 15.0,
+      "length": 30.0,
+      "lip": 1.5
+    },
+    {
+      "category": "Round tube",
+      "name": "\u00d820",
+      "shape": "circle",
+      "size": 20.0,
+      "height": 0.0,
+      "outer": "circle",
+      "wall": 2.5,
+      "stop": 18.0,
+      "length": 35.0,
+      "lip": 1.5
+    },
+    {
+      "category": "Round tube",
+      "name": "\u00d821",
+      "shape": "circle",
+      "size": 21.0,
+      "height": 0.0,
+      "outer": "circle",
+      "wall": 3.0,
+      "stop": 18.0,
+      "length": 35.0,
+      "lip": 1.5
+    },
+    {
+      "category": "Round tube",
+      "name": "\u00d825",
+      "shape": "circle",
+      "size": 25.0,
+      "height": 0.0,
+      "outer": "circle",
+      "wall": 3.0,
+      "stop": 22.0,
+      "length": 42.0,
+      "lip": 2.0
+    },
+    {
+      "category": "Round rod",
+      "name": "\u00d88",
+      "shape": "circle",
+      "size": 8.0,
+      "height": 0.0,
+      "outer": "circle",
+      "wall": 3.0,
+      "stop": 12.0,
+      "length": 22.0,
+      "lip": 0.0
+    },
+    {
+      "category": "Round rod",
+      "name": "\u00d88, square outside",
+      "shape": "circle",
+      "size": 8.0,
+      "height": 0.0,
+      "outer": "square",
+      "wall": 3.0,
+      "stop": 12.0,
+      "length": 22.0,
+      "lip": 0.0
+    },
+    {
+      "category": "Square tube",
+      "name": "20\u00d720",
+      "shape": "square",
+      "size": 20.0,
+      "height": 0.0,
+      "outer": "square",
+      "wall": 3.0,
+      "stop": 18.0,
+      "length": 35.0,
+      "lip": 1.5
+    },
+    {
+      "category": "Square tube",
+      "name": "25\u00d725",
+      "shape": "square",
+      "size": 25.0,
+      "height": 0.0,
+      "outer": "square",
+      "wall": 3.0,
+      "stop": 22.0,
+      "length": 42.0,
+      "lip": 2.0
+    },
+    {
+      "category": "Rectangular tube",
+      "name": "40\u00d720",
+      "shape": "rectangle",
+      "size": 40.0,
+      "height": 20.0,
+      "outer": "rectangle",
+      "wall": 3.0,
+      "stop": 20.0,
+      "length": 45.0,
+      "lip": 1.5
+    }
+  ]
+}

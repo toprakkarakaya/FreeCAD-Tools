@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <circle cx="32" cy="14" r="6" fill="none" stroke="#1f3f73" stroke-width="3"/>
+  <path d="M14 22 H50 L58 56 H6 Z" fill="#dfe6f2" stroke="#1f3f73" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="32" y="48" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#f39c12">kg</text>
+</svg>

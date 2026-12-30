@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>Automated Part Design</name>
+  <description>Automated PartDesign operations: flush pockets for bolt heads, nuts and washers, and more.</description>
+  <version>0.1.0</version>
+  <date>2026-10-02</date>
+  <maintainer email="toprak_karakaya@hotmail.com">Toprak Karakaya</maintainer>
+  <license>LGPL-2.1-or-later</license>
+  <icon>Resources/icons/AutomatedPartDesign.svg</icon>
+
+  <content>
+    <workbench>
+      <name>Automated Part Design</name>
+      <classname>AutomatedPartDesignWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <icon>Resources/icons/AutomatedPartDesign.svg</icon>
+      <freecadmin>1.0.0</freecadmin>
+    </workbench>
+  </content>
+</package>

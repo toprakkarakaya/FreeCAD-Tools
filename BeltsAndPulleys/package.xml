@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>Belts &amp; Pulleys</name>
+  <description>Parametric timing belts (GT2, HTD, T, MXL, XL) and pulleys, a belt drive calculator, and compact belt layouts for 3D printing in TPU.</description>
+  <version>0.1.0</version>
+  <date>2026-10-04</date>
+  <maintainer email="toprak_karakaya@hotmail.com">Toprak Karakaya</maintainer>
+  <license>LGPL-2.1-or-later</license>
+  <icon>Resources/icons/Belts.svg</icon>
+
+  <content>
+    <workbench>
+      <name>Belts &amp; Pulleys</name>
+      <classname>BeltsWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <icon>Resources/icons/Belts.svg</icon>
+      <freecadmin>1.0.0</freecadmin>
+    </workbench>
+  </content>
+</package>

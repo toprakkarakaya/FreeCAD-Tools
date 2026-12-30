@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>Analysis</name>
+  <description>Material library and mass property analysis (mass, volume, center of gravity, moments of inertia) for bodies, parts and assemblies.</description>
+  <version>0.1.0</version>
+  <date>2026-10-04</date>
+  <maintainer email="toprak_karakaya@hotmail.com">Toprak Karakaya</maintainer>
+  <license>LGPL-2.1-or-later</license>
+  <icon>Resources/icons/Analysis.svg</icon>
+
+  <content>
+    <workbench>
+      <name>Analysis</name>
+      <classname>AnalysisWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <icon>Resources/icons/Analysis.svg</icon>
+      <freecadmin>1.0.0</freecadmin>
+    </workbench>
+  </content>
+</package>

@@ -1,0 +1,599 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "category": "Countersunk head tapping screw - FDM (ISO 7050)",
+      "name": "M3",
+      "shape": "circle",
+      "size": 7.9,
+      "length": 0.0,
+      "depth": 3.0,
+      "hole": 3.5
+    },
+    {
+      "category": "Socket head cap screw (ISO 4762)",
+      "name": "M2",
+      "shape": "circle",
+      "size": 3.8,
+      "length": 0.0,
+      "depth": 2.0,
+      "hole": 2.4
+    },
+    {
+      "category": "Socket head cap screw (ISO 4762)",
+      "name": "M2.5",
+      "shape": "circle",
+      "size": 4.5,
+      "length": 0.0,
+      "depth": 2.5,
+      "hole": 2.9
+    },
+    {
+      "category": "Socket head cap screw (ISO 4762)",
+      "name": "M3",
+      "shape": "circle",
+      "size": 5.5,
+      "length": 0.0,
+      "depth": 3.0,
+      "hole": 3.4
+    },
+    {
+      "category": "Socket head cap screw (ISO 4762)",
+      "name": "M4",
+      "shape": "circle",
+      "size": 7.0,
+      "length": 0.0,
+      "depth": 4.0,
+      "hole": 4.5
+    },
+    {
+      "category": "Socket head cap screw (ISO 4762)",
+      "name": "M5",
+      "shape": "circle",
+      "size": 8.5,
+      "length": 0.0,
+      "depth": 5.0,
+      "hole": 5.5
+    },
+    {
+      "category": "Socket head cap screw (ISO 4762)",
+      "name": "M6",
+      "shape": "circle",
+      "size": 10.0,
+      "length": 0.0,
+      "depth": 6.0,
+      "hole": 6.6
+    },
+    {
+      "category": "Socket head cap screw (ISO 4762)",
+      "name": "M8",
+      "shape": "circle",
+      "size": 13.0,
+      "length": 0.0,
+      "depth": 8.0,
+      "hole": 9.0
+    },
+    {
+      "category": "Socket head cap screw (ISO 4762)",
+      "name": "M10",
+      "shape": "circle",
+      "size": 16.1,
+      "length": 0.0,
+      "depth": 10.0,
+      "hole": 11.0
+    },
+    {
+      "category": "Socket head cap screw (ISO 4762)",
+      "name": "M12",
+      "shape": "circle",
+      "size": 18.0,
+      "length": 0.0,
+      "depth": 12.0,
+      "hole": 13.5
+    },
+    {
+      "category": "Button head screw (ISO 7380)",
+      "name": "M3",
+      "shape": "circle",
+      "size": 5.7,
+      "length": 0.0,
+      "depth": 1.65,
+      "hole": 3.4
+    },
+    {
+      "category": "Button head screw - FDM (ISO 7380)",
+      "name": "M3",
+      "shape": "circle",
+      "size": 6.2,
+      "length": 0.0,
+      "depth": 2.6,
+      "hole": 3.4
+    },
+    {
+      "category": "Button head screw (ISO 7380)",
+      "name": "M4",
+      "shape": "circle",
+      "size": 7.6,
+      "length": 0.0,
+      "depth": 2.2,
+      "hole": 4.5
+    },
+    {
+      "category": "Button head screw - FDM (ISO 7380)",
+      "name": "M4",
+      "shape": "circle",
+      "size": 8.1,
+      "length": 0.0,
+      "depth": 2.6,
+      "hole": 4.5
+    },
+    {
+      "category": "Button head screw - FDM (ISO 7380)",
+      "name": "M6",
+      "shape": "circle",
+      "size": 12.1,
+      "length": 0.0,
+      "depth": 4.5,
+      "hole": 6.0
+    },
+    {
+      "category": "Button head screw (ISO 7380)",
+      "name": "M5",
+      "shape": "circle",
+      "size": 9.5,
+      "length": 0.0,
+      "depth": 2.75,
+      "hole": 5.5
+    },
+    {
+      "category": "Button head screw (ISO 7380)",
+      "name": "M6",
+      "shape": "circle",
+      "size": 10.5,
+      "length": 0.0,
+      "depth": 3.3,
+      "hole": 6.6
+    },
+    {
+      "category": "Button head screw (ISO 7380)",
+      "name": "M8",
+      "shape": "circle",
+      "size": 14.0,
+      "length": 0.0,
+      "depth": 4.4,
+      "hole": 9.0
+    },
+    {
+      "category": "Button head screw (ISO 7380)",
+      "name": "M10",
+      "shape": "circle",
+      "size": 17.5,
+      "length": 0.0,
+      "depth": 5.5,
+      "hole": 11.0
+    },
+    {
+      "category": "Hex head bolt (ISO 4017)",
+      "name": "M3",
+      "shape": "hexagon",
+      "size": 5.5,
+      "length": 0.0,
+      "depth": 2.0,
+      "hole": 3.4
+    },
+    {
+      "category": "Hex head bolt - FDM (ISO 4017)",
+      "name": "M3",
+      "shape": "hexagon",
+      "size": 5.8,
+      "length": 0.0,
+      "depth": 2.6,
+      "hole": 3.4
+    },
+    {
+      "category": "Hex head bolt (ISO 4017)",
+      "name": "M4",
+      "shape": "hexagon",
+      "size": 7.0,
+      "length": 0.0,
+      "depth": 2.8,
+      "hole": 4.5
+    },
+    {
+      "category": "Hex head bolt - FDM (ISO 4017)",
+      "name": "M4",
+      "shape": "hexagon",
+      "size": 7.3,
+      "length": 0.0,
+      "depth": 3.4,
+      "hole": 4.5
+    },
+    {
+      "category": "Hex head bolt - FDM (ISO 4017)",
+      "name": "M6",
+      "shape": "hexagon",
+      "size": 10.1,
+      "length": 0.0,
+      "depth": 5.0,
+      "hole": 6.0
+    },
+    {
+      "category": "Hex nut - FDM (ISO 4032)",
+      "name": "M6",
+      "shape": "hexagon",
+      "size": 10.1,
+      "length": 0.0,
+      "depth": 5.0,
+      "hole": 6.0
+    },
+    {
+      "category": "Hex head bolt (ISO 4017)",
+      "name": "M5",
+      "shape": "hexagon",
+      "size": 8.0,
+      "length": 0.0,
+      "depth": 3.5,
+      "hole": 5.5
+    },
+    {
+      "category": "Hex head bolt (ISO 4017)",
+      "name": "M6",
+      "shape": "hexagon",
+      "size": 10.0,
+      "length": 0.0,
+      "depth": 4.0,
+      "hole": 6.6
+    },
+    {
+      "category": "Hex head bolt (ISO 4017)",
+      "name": "M8",
+      "shape": "hexagon",
+      "size": 13.0,
+      "length": 0.0,
+      "depth": 5.3,
+      "hole": 9.0
+    },
+    {
+      "category": "Hex head bolt (ISO 4017)",
+      "name": "M10",
+      "shape": "hexagon",
+      "size": 16.0,
+      "length": 0.0,
+      "depth": 6.4,
+      "hole": 11.0
+    },
+    {
+      "category": "Hex head bolt (ISO 4017)",
+      "name": "M12",
+      "shape": "hexagon",
+      "size": 18.0,
+      "length": 0.0,
+      "depth": 7.5,
+      "hole": 13.5
+    },
+    {
+      "category": "Hex nut (ISO 4032)",
+      "name": "M2",
+      "shape": "hexagon",
+      "size": 4.0,
+      "length": 0.0,
+      "depth": 1.6,
+      "hole": 2.4
+    },
+    {
+      "category": "Hex nut (ISO 4032)",
+      "name": "M2.5",
+      "shape": "hexagon",
+      "size": 5.0,
+      "length": 0.0,
+      "depth": 2.0,
+      "hole": 2.9
+    },
+    {
+      "category": "Hex nut (ISO 4032)",
+      "name": "M3",
+      "shape": "hexagon",
+      "size": 5.5,
+      "length": 0.0,
+      "depth": 2.4,
+      "hole": 3.4
+    },
+    {
+      "category": "Hex nut - FDM (ISO 4032)",
+      "name": "M3",
+      "shape": "hexagon",
+      "size": 5.8,
+      "length": 0.0,
+      "depth": 2.6,
+      "hole": 3.4
+    },
+    {
+      "category": "Hex nut - Side - FDM (ISO 4032)",
+      "name": "M3",
+      "shape": "rectangle",
+      "size": 5.8,
+      "length": 2.6,
+      "depth": 5.8,
+      "hole": 3.4
+    },
+    {
+      "category": "Hex nut - Side - FDM (ISO 4032)",
+      "name": "M2",
+      "shape": "rectangle",
+      "size": 4.3,
+      "length": 1.9,
+      "depth": 4.3,
+      "hole": 2.4
+    },
+    {
+      "category": "Hex nut (ISO 4032)",
+      "name": "M4",
+      "shape": "hexagon",
+      "size": 7.0,
+      "length": 0.0,
+      "depth": 3.2,
+      "hole": 4.5
+    },
+    {
+      "category": "Hex nut - FDM (ISO 4032)",
+      "name": "M4",
+      "shape": "hexagon",
+      "size": 7.3,
+      "length": 0.0,
+      "depth": 3.6,
+      "hole": 4.5
+    },
+    {
+      "category": "Hex nut (ISO 4032)",
+      "name": "M5",
+      "shape": "hexagon",
+      "size": 8.0,
+      "length": 0.0,
+      "depth": 4.7,
+      "hole": 5.5
+    },
+    {
+      "category": "Hex nut (ISO 4032)",
+      "name": "M6",
+      "shape": "hexagon",
+      "size": 10.0,
+      "length": 0.0,
+      "depth": 5.2,
+      "hole": 6.6
+    },
+    {
+      "category": "Hex nut (ISO 4032)",
+      "name": "M8",
+      "shape": "hexagon",
+      "size": 13.0,
+      "length": 0.0,
+      "depth": 6.8,
+      "hole": 9.0
+    },
+    {
+      "category": "Hex nut (ISO 4032)",
+      "name": "M10",
+      "shape": "hexagon",
+      "size": 16.0,
+      "length": 0.0,
+      "depth": 8.4,
+      "hole": 11.0
+    },
+    {
+      "category": "Hex nut (ISO 4032)",
+      "name": "M12",
+      "shape": "hexagon",
+      "size": 18.0,
+      "length": 0.0,
+      "depth": 10.8,
+      "hole": 13.5
+    },
+    {
+      "category": "Thin hex nut (ISO 4035)",
+      "name": "M3",
+      "shape": "hexagon",
+      "size": 5.5,
+      "length": 0.0,
+      "depth": 1.8,
+      "hole": 3.4
+    },
+    {
+      "category": "Thin hex nut (ISO 4035)",
+      "name": "M4",
+      "shape": "hexagon",
+      "size": 7.0,
+      "length": 0.0,
+      "depth": 2.2,
+      "hole": 4.5
+    },
+    {
+      "category": "Thin hex nut (ISO 4035)",
+      "name": "M5",
+      "shape": "hexagon",
+      "size": 8.0,
+      "length": 0.0,
+      "depth": 2.7,
+      "hole": 5.5
+    },
+    {
+      "category": "Thin hex nut (ISO 4035)",
+      "name": "M6",
+      "shape": "hexagon",
+      "size": 10.0,
+      "length": 0.0,
+      "depth": 3.2,
+      "hole": 6.6
+    },
+    {
+      "category": "Thin hex nut (ISO 4035)",
+      "name": "M8",
+      "shape": "hexagon",
+      "size": 13.0,
+      "length": 0.0,
+      "depth": 4.0,
+      "hole": 9.0
+    },
+    {
+      "category": "Thin hex nut (ISO 4035)",
+      "name": "M10",
+      "shape": "hexagon",
+      "size": 16.0,
+      "length": 0.0,
+      "depth": 5.0,
+      "hole": 11.0
+    },
+    {
+      "category": "Thin hex nut (ISO 4035)",
+      "name": "M12",
+      "shape": "hexagon",
+      "size": 18.0,
+      "length": 0.0,
+      "depth": 6.0,
+      "hole": 13.5
+    },
+    {
+      "category": "Square nut (DIN 562)",
+      "name": "M2",
+      "shape": "square",
+      "size": 4.0,
+      "length": 0.0,
+      "depth": 1.2,
+      "hole": 2.4
+    },
+    {
+      "category": "Square nut (DIN 562)",
+      "name": "M2.5",
+      "shape": "square",
+      "size": 5.0,
+      "length": 0.0,
+      "depth": 1.6,
+      "hole": 2.9
+    },
+    {
+      "category": "Square nut (DIN 562)",
+      "name": "M3",
+      "shape": "square",
+      "size": 5.5,
+      "length": 0.0,
+      "depth": 1.8,
+      "hole": 3.4
+    },
+    {
+      "category": "Square nut (DIN 562)",
+      "name": "M4",
+      "shape": "square",
+      "size": 7.0,
+      "length": 0.0,
+      "depth": 2.2,
+      "hole": 4.5
+    },
+    {
+      "category": "Square nut (DIN 562)",
+      "name": "M5",
+      "shape": "square",
+      "size": 8.0,
+      "length": 0.0,
+      "depth": 2.7,
+      "hole": 5.5
+    },
+    {
+      "category": "Square nut (DIN 562)",
+      "name": "M6",
+      "shape": "square",
+      "size": 10.0,
+      "length": 0.0,
+      "depth": 3.2,
+      "hole": 6.6
+    },
+    {
+      "category": "Square nut (DIN 562)",
+      "name": "M8",
+      "shape": "square",
+      "size": 13.0,
+      "length": 0.0,
+      "depth": 4.0,
+      "hole": 9.0
+    },
+    {
+      "category": "Washer (ISO 7089)",
+      "name": "M2",
+      "shape": "circle",
+      "size": 5.0,
+      "length": 0.0,
+      "depth": 0.3,
+      "hole": 2.4
+    },
+    {
+      "category": "Washer (ISO 7089)",
+      "name": "M2.5",
+      "shape": "circle",
+      "size": 6.0,
+      "length": 0.0,
+      "depth": 0.5,
+      "hole": 2.9
+    },
+    {
+      "category": "Washer (ISO 7089)",
+      "name": "M3",
+      "shape": "circle",
+      "size": 7.0,
+      "length": 0.0,
+      "depth": 0.5,
+      "hole": 3.4
+    },
+    {
+      "category": "Washer (ISO 7089)",
+      "name": "M4",
+      "shape": "circle",
+      "size": 9.0,
+      "length": 0.0,
+      "depth": 0.8,
+      "hole": 4.5
+    },
+    {
+      "category": "Washer (ISO 7089)",
+      "name": "M5",
+      "shape": "circle",
+      "size": 10.0,
+      "length": 0.0,
+      "depth": 1.0,
+      "hole": 5.5
+    },
+    {
+      "category": "Washer (ISO 7089)",
+      "name": "M6",
+      "shape": "circle",
+      "size": 12.0,
+      "length": 0.0,
+      "depth": 1.6,
+      "hole": 6.6
+    },
+    {
+      "category": "Washer (ISO 7089)",
+      "name": "M8",
+      "shape": "circle",
+      "size": 16.0,
+      "length": 0.0,
+      "depth": 1.6,
+      "hole": 9.0
+    },
+    {
+      "category": "Washer (ISO 7089)",
+      "name": "M10",
+      "shape": "circle",
+      "size": 20.0,
+      "length": 0.0,
+      "depth": 2.0,
+      "hole": 11.0
+    },
+    {
+      "category": "Washer (ISO 7089)",
+      "name": "M12",
+      "shape": "circle",
+      "size": 24.0,
+      "length": 0.0,
+      "depth": 2.5,
+      "hole": 13.5
+    }
+  ]
+}

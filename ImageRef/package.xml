@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>ImageRef</name>
+  <description>Reference images: insert onto faces or sketches, resize and move them with the mouse, scale by two known points.</description>
+  <version>0.1.0</version>
+  <date>2026-11-07</date>
+  <maintainer email="toprak_karakaya@hotmail.com">Toprak Karakaya</maintainer>
+  <license>LGPL-2.1-or-later</license>
+  <content>
+    <workbench>
+      <name>ImageRef</name>
+      <classname>ImageRefWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <icon>Resources/icons/ImageRef_Insert.svg</icon>
+      <freecadmin>1.0.0</freecadmin>
+    </workbench>
+  </content>
+</package>
